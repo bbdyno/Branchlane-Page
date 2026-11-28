@@ -58,6 +58,11 @@
   <li><strong>결과.</strong> 아직 고르지 않은 충돌은 빨간 칸으로 남고, 자동으로 병합된 곳은 따로 표시됩니다.</li>
   <li><strong>충돌마다 고르기.</strong> 내 변경, 상대 변경, 둘 다, 둘 다 역순, 베이스 중에서 고르거나 직접 편집합니다. 다 고르면 위쪽 막대의 계속을 누릅니다.</li>
 </ol>
+<h3 id="settle">줄마다, 또는 여러 파일을 한꺼번에<a class="anchor" href="#settle" aria-label="#줄마다, 또는 여러 파일을 한꺼번에">#</a></h3>
+<p>양쪽에서 원하는 줄을 체크하거나, <kbd>O</kbd>, <kbd>T</kbd>, <kbd>B</kbd>로 내 쪽, 상대 쪽, 양쪽을 고릅니다. 충돌 편집기의 <strong>한꺼번에 풀기...</strong>는 양쪽이 같은 변경이거나 한쪽이 다른 쪽을 이미 담은 경우처럼 판단이 필요 없는 부분을 모든 파일에서 풀고, 같은 충돌을 전에 푼 방법도 다시 씁니다. 나머지는 AI에게 묻고, 저장하기 전에 파일마다 직접 확인합니다. <strong>에이전트에게 맡기기</strong>는 연결한 에이전트에게 충돌을 넘깁니다. 에이전트는 푼 파일을 스테이징만 하고, 마무리는 직접 합니다.</p>
+
+<h2 id="split">커밋 나누기<a class="anchor" href="#split" aria-label="#커밋 나누기">#</a></h2>
+<p>변경이 여러 커밋에 나눠 들어가야 할 때는 커밋 입력 칸 아래 <strong>커밋 나누기</strong>를 누르거나, 명령 팔레트에서 <strong>변경을 커밋 여러 개로 나누기...</strong>를 고릅니다. AI가 헝크 단위로 커밋을 제안하면 이름을 고치거나 순서를 바꾼 뒤 커밋합니다. 실행 취소 한 번으로 모두 되돌립니다.</p>
 
 <h2 id="assistant">AI와 비서<a class="anchor" href="#assistant" aria-label="#AI와 비서">#</a></h2>
 <p>설정 &gt; 비서에서 로컬 모델, 내 API 키, Apple 온디바이스 모델 중에서 고릅니다. 요청하기 전에는 아무것도 보내지 않습니다. 비서는 <kbd>⇧⌘I</kbd>로 부르고, 비서가 제안한 변경은 내가 실행을 누를 때까지 카드로 기다립니다.</p>
@@ -76,7 +81,7 @@
 <nav class="next" aria-label="이전, 다음"><a class="back" href="../../../ko/guide/everyday/"><small>이전</small><b>매일 쓰는 Git</b></a><a class="fwd" href="../../../ko/guide/shortcuts/"><small>다음</small><b>단축키</b></a></nav>
 <footer class="foot"><a href="https://github.com/bbdyno/Branchlane-Page/edit/main/_docs/ko/guide-pro.html">이 페이지 고치기</a><a href="https://github.com/bbdyno/Branchlane-Page/issues">지원</a><a href="../../../privacy/">개인정보 처리방침</a><a href="../../../ko/">제품 소개</a><p>Apple, App Store, Mac은 미국 및 기타 국가와 지역에 등록된 Apple Inc.의 상표입니다.</p></footer>
 </article></main>
-<aside class="outline"><p>이 페이지에서</p><ul><li><a href="#rebase">인터랙티브 리베이스</a></li><li><a href="#stacks">쌓은 브랜치</a></li><li><a href="#conflicts">충돌 편집기</a></li><li><a href="#assistant">AI와 비서</a></li><li><a href="#more">그 밖의 Pro 도구</a></li></ul></aside>
+<aside class="outline"><p>이 페이지에서</p><ul><li><a href="#rebase">인터랙티브 리베이스</a></li><li><a href="#stacks">쌓은 브랜치</a></li><li><a href="#conflicts">충돌 편집기</a></li><li class="sub"><a href="#settle">줄마다, 또는 여러 파일을 한꺼번에</a></li><li><a href="#split">커밋 나누기</a></li><li><a href="#assistant">AI와 비서</a></li><li><a href="#more">그 밖의 Pro 도구</a></li></ul></aside>
 </div>
 <dialog aria-label="문서 검색"><input type="search" placeholder="문서 검색" aria-label="문서 검색" autocomplete="off" spellcheck="false"><ul class="hits"><li class="none">도구, 설정, 궁금한 것을 입력하세요.</li></ul></dialog>
 <script src="../../../assets/docs.js?v=20261126"></script>

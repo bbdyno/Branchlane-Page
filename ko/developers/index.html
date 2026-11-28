@@ -58,7 +58,7 @@
 </ul>
 
 <h2 id="quick">1분 만에 확인하기<a class="anchor" href="#quick" aria-label="#1분 만에 확인하기">#</a></h2>
-<p>설정 &gt; 에이전트에서 연결을 켜고 토큰을 복사한 뒤, 서버가 답하는지 봅니다.</p>
+<p>설정 &gt; 에이전트에서 연결을 켜고 에이전트를 추가해 그 토큰을 복사한 뒤, 서버가 답하는지 봅니다.</p>
 <div class="code"><div class="code-head"><span>터미널</span><button class="copy" type="button">복사</button></div><pre tabindex="0"><code><span class="w">export</span> BRANCHLANE_TOKEN=<span class="s">"설정에서 복사한 토큰"</span>
 
 <span class="w">curl</span> <span class="k">-s</span> http://127.0.0.1:47120/mcp \
@@ -71,6 +71,9 @@ lane_status
 lane_checkpoint
 lane_evidence
 lane_propose
+lane_take_in
+lane_conflicts
+lane_resolve
 lane_request</code></pre></div>
 
 <h2 id="before">시작하기 전에<a class="anchor" href="#before" aria-label="#시작하기 전에">#</a></h2>

@@ -17,6 +17,11 @@
   <li>Take the whole lane, leave out files or single hunks, or send it back with your reasons. Integrated lanes come back out with one commit.</li>
 </ol>
 
+<h2 id="compare">One task, several agents</h2>
+<p>In <strong>Hand a Task to an Agent</strong>, turn on <strong>Give it to several agents and compare</strong>. Each agent gets a lane of its own from the same start. When they ask for review, choose <strong>Compare Lanes</strong> from a lane's menu, look at the results side by side and choose <strong>Keep This One...</strong>; the others are put away with a checkpoint.</p>
+<h2 id="settle">When the target moved on</h2>
+<p>When the lane's target changed since the agent started, <strong>Ask the Agent to Settle</strong> sends the lane back: the agent merges the target into its lane and settles the conflicts in its own folder. The target branch does not move.</p>
+
 <h2 id="ask">What to tell your agent</h2>
 <p>Once it is connected, ask for the work as usual and add a line about lanes.</p>
 <pre data-lang="text" data-file="Claude Code"><code>Work in a Branchlane lane. Retry sync with exponential backoff when the server is busy,

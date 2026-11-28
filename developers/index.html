@@ -58,7 +58,7 @@
 </ul>
 
 <h2 id="quick">Check it in a minute<a class="anchor" href="#quick" aria-label="#Check it in a minute">#</a></h2>
-<p>Turn on connections in Settings &gt; Agents, copy the token, and see whether the server answers.</p>
+<p>Turn on connections in Settings &gt; Agents, add an agent, copy its token, and see whether the server answers.</p>
 <div class="code"><div class="code-head"><span>Terminal</span><button class="copy" type="button">Copy</button></div><pre tabindex="0"><code><span class="w">export</span> BRANCHLANE_TOKEN=<span class="s">"the token from Settings"</span>
 
 <span class="w">curl</span> <span class="k">-s</span> http://127.0.0.1:47120/mcp \
@@ -71,6 +71,9 @@ lane_status
 lane_checkpoint
 lane_evidence
 lane_propose
+lane_take_in
+lane_conflicts
+lane_resolve
 lane_request</code></pre></div>
 
 <h2 id="before">Before you start<a class="anchor" href="#before" aria-label="#Before you start">#</a></h2>

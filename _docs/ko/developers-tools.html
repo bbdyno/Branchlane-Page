@@ -87,6 +87,24 @@
   "status": "proposed"
 }</code></pre>
 
+<h2 id="lane_take_in" class="sig"><code>lane_take_in</code></h2>
+<p>Lane의 대상 브랜치를 Lane 브랜치로 병합합니다. 폴더의 작업을 먼저 커밋합니다. 대상이 앞서 나갔을 때 Lane을 자기 폴더에서 최신으로 맞추고, 대상 브랜치는 움직이지 않습니다. 충돌이 나면 멈추고 목록을 돌려줍니다. 충돌은 <code>lane_conflicts</code>와 <code>lane_resolve</code>로 풉니다.</p>
+
+<h2 id="lane_conflicts" class="sig"><code>lane_conflicts</code><span class="badge read">읽기 전용</span></h2>
+<p>Lane 폴더, 또는 사람이 Branchlane에서 충돌을 넘겨준 폴더에 남은 충돌입니다. 부분마다 공통 조상, 양쪽 내용, 주변 몇 줄이 함께 옵니다.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">인자</th><th scope="col">형식</th><th scope="col">설명</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code></th><td>string</td><td>목록이 잘렸을 때 이 파일만. 저장소 안의 경로입니다.</td></tr>
+</tbody></table></div>
+
+<h2 id="lane_resolve" class="sig"><code>lane_resolve</code></h2>
+<p>충돌한 파일 하나를 풀고 스테이징합니다. 모든 부분에 대해 <code>parts</code>를 주거나, 파일 전체를 <code>content</code>로 주거나, <code>take</code>를 줍니다. 아무것도 주지 않으면 충돌 표시가 남지 않은 경우에 한해 디스크에서 고친 파일을 그대로 스테이징합니다. Lane에서는 마지막 파일을 풀면 병합을 커밋합니다. 사람이 넘겨준 폴더에서는 스테이징까지만 하고, 커밋이나 계속하기는 사람이 합니다. 손으로 푼 파일은 검토에 표시됩니다.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">인자</th><th scope="col">형식</th><th scope="col">설명</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code><span class="req">필수</span></th><td>string</td><td>충돌한 파일.</td></tr>
+<tr><th scope="row"><code>parts</code></th><td>array</td><td>부분마다 하나씩: <code>part</code>(<code>lane_conflicts</code>가 준 위치), <code>take</code>(<code>ours</code>, <code>theirs</code>, <code>both</code>, <code>both_reversed</code>, <code>base</code>, <code>text</code> 중 하나), <code>take</code>가 <code>text</code>일 때의 <code>text</code>.</td></tr>
+<tr><th scope="row"><code>content</code></th><td>string</td><td>병합한 파일 전체.</td></tr>
+<tr><th scope="row"><code>take</code></th><td>enum</td><td>파일 전체를 <code>ours</code>, <code>theirs</code>, <code>delete</code> 중 하나로.</td></tr>
+</tbody></table></div>
+
 <h2 id="lane_request" class="sig"><code>lane_request</code></h2>
 <p>푸시, 강제 푸시, 기록 다시 쓰기를 요청합니다. 정책이 정하고, 일부는 사람의 승인을 최대 2분 기다립니다. 승인된 푸시는 사람의 인증 정보로 실행됩니다.</p>
 <div class="table-wrap"><table class="params"><thead><tr><th scope="col">인자</th><th scope="col">형식</th><th scope="col">설명</th></tr></thead><tbody>

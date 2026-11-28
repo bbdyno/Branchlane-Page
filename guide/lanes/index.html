@@ -58,6 +58,11 @@
   <li>Take the whole lane, leave out files or single hunks, or send it back with your reasons. Integrated lanes come back out with one commit.</li>
 </ol>
 
+<h2 id="compare">One task, several agents<a class="anchor" href="#compare" aria-label="#One task, several agents">#</a></h2>
+<p>In <strong>Hand a Task to an Agent</strong>, turn on <strong>Give it to several agents and compare</strong>. Each agent gets a lane of its own from the same start. When they ask for review, choose <strong>Compare Lanes</strong> from a lane's menu, look at the results side by side and choose <strong>Keep This One...</strong>; the others are put away with a checkpoint.</p>
+<h2 id="settle">When the target moved on<a class="anchor" href="#settle" aria-label="#When the target moved on">#</a></h2>
+<p>When the lane's target changed since the agent started, <strong>Ask the Agent to Settle</strong> sends the lane back: the agent merges the target into its lane and settles the conflicts in its own folder. The target branch does not move.</p>
+
 <h2 id="ask">What to tell your agent<a class="anchor" href="#ask" aria-label="#What to tell your agent">#</a></h2>
 <p>Once it is connected, ask for the work as usual and add a line about lanes.</p>
 <div class="code"><div class="code-head"><span>Claude Code</span><button class="copy" type="button">Copy</button></div><pre tabindex="0"><code>Work in a Branchlane lane. Retry sync with exponential backoff when the server is busy,
@@ -73,7 +78,7 @@ record the swift test run as evidence, then ask for review.</code></pre></div>
 <nav class="next" aria-label="Previous, Next"><a class="back" href="../../guide/shortcuts/"><small>Previous</small><b>Keyboard shortcuts</b></a><a class="fwd" href="../../guide/troubleshooting/"><small>Next</small><b>Troubleshooting</b></a></nav>
 <footer class="foot"><a href="https://github.com/bbdyno/Branchlane-Page/edit/main/_docs/en/guide-lanes.html">Edit this page</a><a href="https://github.com/bbdyno/Branchlane-Page/issues">Support</a><a href="../../privacy/">Privacy Policy</a><a href="../../">Product</a><p>Apple, App Store and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p></footer>
 </article></main>
-<aside class="outline"><p>On this page</p><ul><li><a href="#steps">How it goes</a></li><li><a href="#ask">What to tell your agent</a></li><li><a href="#terminal">See it from Terminal</a></li></ul></aside>
+<aside class="outline"><p>On this page</p><ul><li><a href="#steps">How it goes</a></li><li><a href="#compare">One task, several agents</a></li><li><a href="#settle">When the target moved on</a></li><li><a href="#ask">What to tell your agent</a></li><li><a href="#terminal">See it from Terminal</a></li></ul></aside>
 </div>
 <dialog aria-label="Search docs"><input type="search" placeholder="Search docs" aria-label="Search docs" autocomplete="off" spellcheck="false"><ul class="hits"><li class="none">Type a tool, a setting or a question.</li></ul></dialog>
 <script src="../../assets/docs.js?v=20261126"></script>
