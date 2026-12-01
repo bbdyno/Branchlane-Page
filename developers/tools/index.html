@@ -128,6 +128,24 @@
   <span class="k">"status"</span>: <span class="s">"proposed"</span>
 }</code></pre></div>
 
+<h2 id="lane_take_in" class="sig"><code>lane_take_in</code><a class="anchor" href="#lane_take_in" aria-label="#lane_take_in">#</a></h2>
+<p>Merges the lane's target into its branch, committing the folder's work first. When the target moved on, this brings the lane up to date in its own folder; the target does not move. It stops on conflicts and lists them. Settle those with <code>lane_conflicts</code> and <code>lane_resolve</code>.</p>
+
+<h2 id="lane_conflicts" class="sig"><code>lane_conflicts</code><span class="badge read">Read-only</span><a class="anchor" href="#lane_conflicts" aria-label="#lane_conflicts">#</a></h2>
+<p>The conflicts left to settle in the lane's folder, or in a folder whose conflicts the person handed to the agent in Branchlane. Each part comes with the common base, both sides and a few lines around it.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code></th><td>string</td><td>Only this file, as a path in the repository, when the list was cut short.</td></tr>
+</tbody></table></div>
+
+<h2 id="lane_resolve" class="sig"><code>lane_resolve</code><a class="anchor" href="#lane_resolve" aria-label="#lane_resolve">#</a></h2>
+<p>Settles one conflicted file and stages it. Give <code>parts</code> for every part, <code>content</code> for the whole file, or <code>take</code>. With none of them, the file as edited on disk is staged if no conflict markers are left. In a lane the merge is committed once the last file is settled. In a folder the person handed over, the agent stops at staging: committing or continuing stays with the person, and files settled by hand are marked in review.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code><span class="req">required</span></th><td>string</td><td>The conflicted file.</td></tr>
+<tr><th scope="row"><code>parts</code></th><td>array</td><td>One entry per part: <code>part</code> (the position from <code>lane_conflicts</code>), <code>take</code> (<code>ours</code>, <code>theirs</code>, <code>both</code>, <code>both_reversed</code>, <code>base</code> or <code>text</code>) and <code>text</code> when <code>take</code> is <code>text</code>.</td></tr>
+<tr><th scope="row"><code>content</code></th><td>string</td><td>The whole merged file.</td></tr>
+<tr><th scope="row"><code>take</code></th><td>enum</td><td><code>ours</code>, <code>theirs</code> or <code>delete</code> for the whole file.</td></tr>
+</tbody></table></div>
+
 <h2 id="lane_request" class="sig"><code>lane_request</code><a class="anchor" href="#lane_request" aria-label="#lane_request">#</a></h2>
 <p>Asks to push, force-push or rewrite history. The policy decides, and some requests wait up to two minutes for the person. An approved push runs with the person's credentials.</p>
 <div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
@@ -141,7 +159,7 @@
 <nav class="next" aria-label="Previous, Next"><a class="back" href="../../developers/lanes/"><small>Previous</small><b>Lane flow and states</b></a><a class="fwd" href="../../developers/protocol/"><small>Next</small><b>Protocol</b></a></nav>
 <footer class="foot"><a href="https://github.com/bbdyno/Branchlane-Page/edit/main/_docs/en/developers-tools.html">Edit this page</a><a href="https://github.com/bbdyno/Branchlane-Page/issues">Support</a><a href="../../privacy/">Privacy Policy</a><a href="../../">Product</a><p>Apple, App Store and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p></footer>
 </article></main>
-<aside class="outline"><p>On this page</p><ul><li><a href="#common">Common arguments</a></li><li><a href="#lane_begin">lane_begin</a></li><li><a href="#lane_status">lane_status</a></li><li><a href="#lane_checkpoint">lane_checkpoint</a></li><li><a href="#lane_evidence">lane_evidence</a></li><li><a href="#lane_propose">lane_propose</a></li><li class="sub"><a href="#lane_propose-example">Example</a></li><li><a href="#lane_request">lane_request</a></li></ul></aside>
+<aside class="outline"><p>On this page</p><ul><li><a href="#common">Common arguments</a></li><li><a href="#lane_begin">lane_begin</a></li><li><a href="#lane_status">lane_status</a></li><li><a href="#lane_checkpoint">lane_checkpoint</a></li><li><a href="#lane_evidence">lane_evidence</a></li><li><a href="#lane_propose">lane_propose</a></li><li class="sub"><a href="#lane_propose-example">Example</a></li><li><a href="#lane_take_in">lane_take_in</a></li><li><a href="#lane_conflicts">lane_conflicts</a></li><li><a href="#lane_resolve">lane_resolve</a></li><li><a href="#lane_request">lane_request</a></li></ul></aside>
 </div>
 <dialog aria-label="Search docs"><input type="search" placeholder="Search docs" aria-label="Search docs" autocomplete="off" spellcheck="false"><ul class="hits"><li class="none">Type a tool, a setting or a question.</li></ul></dialog>
 <script src="../../assets/docs.js?v=20261126"></script>

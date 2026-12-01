@@ -1,5 +1,5 @@
 <h2 id="add">Add the server</h2>
-<p>Open Settings &gt; Agents, turn on <strong>Let agents connect</strong>, and copy the line for your agent. It already holds your port and token. Branchlane never writes these files for you.</p>
+<p>Open Settings &gt; Agents, turn on <strong>Let agents connect</strong>, and choose <strong>Add Agent</strong>. Each agent gets a token of its own, which can be limited to one repository and removed without touching the others. Copy the line for your agent; it already holds your port and that agent's token. Branchlane never writes these files for you. Recent Requests lists what each agent asked for, without any content, and the setting <strong>Ask for Touch ID or Password Before Allowing a Request</strong> makes approvals such as a push need you at the Mac.</p>
 <tabs>
 <tab name="Claude Code"><p>Run once in Terminal, then check that it connected:</p>
 <pre data-lang="bash"><code>claude mcp add --transport http branchlane \

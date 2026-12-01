@@ -87,6 +87,24 @@
   "status": "proposed"
 }</code></pre>
 
+<h2 id="lane_take_in" class="sig"><code>lane_take_in</code></h2>
+<p>Merges the lane's target into its branch, committing the folder's work first. When the target moved on, this brings the lane up to date in its own folder; the target does not move. It stops on conflicts and lists them. Settle those with <code>lane_conflicts</code> and <code>lane_resolve</code>.</p>
+
+<h2 id="lane_conflicts" class="sig"><code>lane_conflicts</code><span class="badge read">Read-only</span></h2>
+<p>The conflicts left to settle in the lane's folder, or in a folder whose conflicts the person handed to the agent in Branchlane. Each part comes with the common base, both sides and a few lines around it.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code></th><td>string</td><td>Only this file, as a path in the repository, when the list was cut short.</td></tr>
+</tbody></table></div>
+
+<h2 id="lane_resolve" class="sig"><code>lane_resolve</code></h2>
+<p>Settles one conflicted file and stages it. Give <code>parts</code> for every part, <code>content</code> for the whole file, or <code>take</code>. With none of them, the file as edited on disk is staged if no conflict markers are left. In a lane the merge is committed once the last file is settled. In a folder the person handed over, the agent stops at staging: committing or continuing stays with the person, and files settled by hand are marked in review.</p>
+<div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
+<tr><th scope="row"><code>file</code><span class="req">required</span></th><td>string</td><td>The conflicted file.</td></tr>
+<tr><th scope="row"><code>parts</code></th><td>array</td><td>One entry per part: <code>part</code> (the position from <code>lane_conflicts</code>), <code>take</code> (<code>ours</code>, <code>theirs</code>, <code>both</code>, <code>both_reversed</code>, <code>base</code> or <code>text</code>) and <code>text</code> when <code>take</code> is <code>text</code>.</td></tr>
+<tr><th scope="row"><code>content</code></th><td>string</td><td>The whole merged file.</td></tr>
+<tr><th scope="row"><code>take</code></th><td>enum</td><td><code>ours</code>, <code>theirs</code> or <code>delete</code> for the whole file.</td></tr>
+</tbody></table></div>
+
 <h2 id="lane_request" class="sig"><code>lane_request</code></h2>
 <p>Asks to push, force-push or rewrite history. The policy decides, and some requests wait up to two minutes for the person. An approved push runs with the person's credentials.</p>
 <div class="table-wrap"><table class="params"><thead><tr><th scope="col">Argument</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>

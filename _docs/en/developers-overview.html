@@ -17,7 +17,7 @@
 </ul>
 
 <h2 id="quick">Check it in a minute</h2>
-<p>Turn on connections in Settings &gt; Agents, copy the token, and see whether the server answers.</p>
+<p>Turn on connections in Settings &gt; Agents, add an agent, copy its token, and see whether the server answers.</p>
 <pre data-lang="bash"><code>export BRANCHLANE_TOKEN="the token from Settings"
 
 curl -s http://127.0.0.1:47120/mcp \
@@ -30,6 +30,9 @@ lane_status
 lane_checkpoint
 lane_evidence
 lane_propose
+lane_take_in
+lane_conflicts
+lane_resolve
 lane_request</code></pre>
 
 <h2 id="before">Before you start</h2>
