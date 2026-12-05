@@ -51,7 +51,7 @@
       <div class="wrap">
         <span class="ref " style="--c:var(--teal)">14 days free for eligible new Pro subscribers</span>
         <h1>Everyday Git is free.<br>Pro adds the advanced tools.</h1>
-        <p class="lede">No Branchlane account, license key, or cloud service. Branchlane is sold only on the App Store. Subscribe there only when you want the advanced tools.</p>
+        <p class="lede">No Branchlane account or cloud service. Get Branchlane on the App Store and pay Apple, or download it from this website and buy a license key for a little less.</p>
       </div>
     </section>
 
@@ -81,10 +81,10 @@
           </article>
           <article class="plan best">
             <div class="plan-top"><h2 style="font-size:1.28rem;letter-spacing:-.018em">Pro</h2><span class="show-yearly"><span class="ref solid" style="--c:var(--teal)">Best value</span></span></div>
-            <p class="amount show-yearly"><strong>$19.99</strong><span>/ first year</span></p>
+            <p class="amount show-yearly"><strong>$29.99</strong><span>/ year</span></p>
             <p class="amount show-monthly"><strong>$3.99</strong><span>/ month</span></p>
-            <p class="sub show-yearly">₩29,000 for the first year in Korea. 14-day trial, then renews at $29.99 / ₩39,000 per year until canceled. Save 33% at the first-year launch price.</p>
-            <p class="sub show-monthly">₩4,900 / month in Korea. 14-day trial, then billed monthly until canceled.</p>
+            <p class="sub show-yearly">₩39,000 / year in Korea. 14-day trial, then renews yearly until canceled. Or pay once: Lifetime is $79.99 / ₩129,000.</p>
+            <p class="sub show-monthly">₩4,900 / month in Korea. 14-day trial, then billed monthly until canceled. Or pay once: Lifetime is $79.99 / ₩129,000.</p>
             <a class="btn primary" href="https://apps.apple.com/app/id6785129372">Start 14-day free trial</a>
             <ul class="checks">
               <li class="all">Everything in Free</li>
@@ -99,7 +99,31 @@
             </ul>
           </article>
         </div>
-        <p class="fine">Prices shown are the intended U.S. and Korea storefront prices. Eligibility, taxes, currency conversion, and the final price are confirmed by the App Store before purchase. The launch offer is available for a limited time.</p>
+        <p class="fine">Prices shown are the U.S. and Korea App Store prices. Eligibility, taxes, currency conversion, and the final price are confirmed by the App Store before purchase.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="website" style="padding-top:24px">
+      <div class="wrap">
+        <header class="head">
+          <h2>Or buy on the website.</h2>
+          <p class="lede">The same app, downloaded from this site, with a license key instead of the App Store. Yearly or lifetime, about 7% less, sold by Paddle with Korean and international payment methods. 14 days of Pro to try first.</p>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <div class="plan-top"><h3>Pro Yearly</h3></div>
+            <p class="amount"><strong>$27.99</strong><span>/ year</span></p>
+            <p class="sub">₩36,000 / year in Korea. Renews until you cancel. One key, up to 3 Macs.</p>
+            <a class="btn ghost" href="../buy/?plan=yearly">Buy yearly</a>
+          </article>
+          <article class="plan">
+            <div class="plan-top"><h3>Pro Lifetime</h3></div>
+            <p class="amount"><strong>$74.99</strong><span>once</span></p>
+            <p class="sub">₩119,000 once in Korea. Pro and every update, nothing to renew. One key, up to 3 Macs.</p>
+            <a class="btn ghost" href="../buy/?plan=lifetime">Buy lifetime</a>
+          </article>
+        </div>
+        <p class="fine"><a href="../download/">Download the website version</a> · <a href="../refunds/">Refunds within 14 days</a> · App Store purchases and website keys do not carry over to each other.</p>
       </div>
     </section>
 
@@ -131,7 +155,8 @@
           <details><summary>How do I cancel or restore?</summary><p>Manage or cancel through your App Store account settings. Existing purchases can be restored inside Branchlane.</p></details>
           <details><summary>Who decides trial eligibility?</summary><p>The App Store determines eligibility for introductory offers. Branchlane shows the available offer before you confirm.</p></details>
           <details><summary>Can my company buy Pro for a team?</summary><p>Yes. Companies can buy Branchlane Pro seats through Apple Business Manager, and schools through Apple School Manager, then assign them to people. Each seat is the same Pro subscription at the same price, with no Branchlane account or license key.</p></details>
-          <details><summary>Does a subscription upload my code?</summary><p>No. StoreKit handles subscription state, and there is no Branchlane server. Repository data leaves your Mac only when you ask: to a Git remote you chose, to GitHub, GitLab, or Bitbucket with your own token, or to the AI provider you configured. The assistant sends your questions and what it reads to that provider, and calls only the MCP servers you connect.</p></details>
+          <details><summary>App Store or website?</summary><p>The app is the same. The App Store version is billed by Apple: monthly, yearly or lifetime, with Family Sharing and Apple Business Manager. The website version uses a key from this site: yearly or lifetime, about 7% less, sold by Paddle, and it updates itself. A purchase on one does not unlock the other. <a href="../download/#faq">More about the website version</a>.</p></details>
+          <details><summary>Does a subscription upload my code?</summary><p>No. On the App Store, StoreKit handles subscription state. The website version talks to our license server only to check the license, with the key and a one-way hash of the Mac; never your code. Repository data leaves your Mac only when you ask: to a Git remote you chose, to GitHub, GitLab, or Bitbucket with your own token, or to the AI provider you configured. The assistant sends your questions and what it reads to that provider, and calls only the MCP servers you connect.</p></details>
           <details><summary>Can I try a theme before paying?</summary><p>Yes. Every theme can be previewed on the whole window in Settings &gt; Themes. White and Black are free to apply; the other themes and your own themes need Pro. Closing the preview goes back to your theme.</p></details>
           <details><summary>Why do some scripts and hooks need a Terminal command?</summary><p>macOS quarantines files written by App Store apps. Scripts and Git hooks that arrive through a clone, pull, or checkout in Branchlane need one Terminal command before they can run: <code>xattr -dr com.apple.quarantine &lt;repo&gt;</code>. Branchlane shows the command when this blocks a Git operation. Files Branchlane writes later need it again. Hooks already on disk run normally.</p></details>
         </div>

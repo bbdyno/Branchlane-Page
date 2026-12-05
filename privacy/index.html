@@ -48,7 +48,7 @@
       <p class="kicker">Privacy Policy</p>
       <h1>Branchlane Privacy Policy</h1>
       <p class="subtitle">Branchlane is designed as a private, native Git client for Mac. It does not require a Branchlane account, does not use a Branchlane-operated backend, and does not upload your repositories to a Branchlane server.</p>
-      <p class="updated">Last updated: November 28, 2026</p>
+      <p class="updated">Last updated: December 5, 2026</p>
 
       <div class="callout">
         <p><strong>Summary:</strong> Branchlane keeps repository data on your Mac. The app uses local Git, local preferences, macOS security-scoped bookmarks, StoreKit for App Store subscriptions, and direct connections from your Mac to services you choose, such as Git remotes, GitHub or GitLab, an AI provider you configured, MCP servers you connect, and Gravatar for profile pictures, which you can turn off.</p>
@@ -59,7 +59,7 @@
       <p>For privacy questions, contact us through the Branchlane support page at <a href="https://github.com/bbdyno/Branchlane-Page/issues">https://github.com/bbdyno/Branchlane-Page/issues</a>.</p>
 
       <h2>2. Information Branchlane Does Not Collect</h2>
-      <p>Branchlane does not operate a user account system, analytics backend, cloud sync service, repository hosting service, or custom license server. Branchlane does not collect, sell, rent, or share your repository contents through any Branchlane-operated server.</p>
+      <p>Branchlane does not operate a user account system, analytics backend, cloud sync service, or repository hosting service. Branchlane does not collect, sell, rent, or share your repository contents through any Branchlane-operated server. The only server Branchlane runs is the license server for the version sold on this website, described in section 5A; the App Store version never contacts it.</p>
 
       <h2>3. Information Stored Locally On Your Mac</h2>
       <p>Branchlane stores certain information locally so the app can work as expected. This may include:</p>
@@ -89,6 +89,17 @@
       <p>Branchlane Pro subscriptions are handled through Apple's StoreKit and the App Store. Apple processes purchases, renewals, cancellations, refunds, payment information, and subscription management. Branchlane does not receive your full payment card details.</p>
       <p>Branchlane uses StoreKit to load available subscription products, start purchases, restore purchases, and check whether an active entitlement exists on your Mac.</p>
       <p>After several successful commits and pushes on different days, Branchlane may ask for an App Store rating through StoreKit, at most once per version. Apple decides whether the request is shown, and a rating or review you leave goes to Apple, not to Branchlane.</p>
+
+      <h2>5A. Website Purchases, Licenses And Updates</h2>
+      <p>This section applies only to the version of Branchlane downloaded from this website.</p>
+      <ul>
+        <li><strong>Payment.</strong> Paddle.com is our reseller and Merchant of Record. Paddle collects your payment details, billing address and email, handles tax and receipts, and processes them under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. We never receive your card details.</li>
+        <li><strong>License server.</strong> When a purchase completes, Paddle tells our license server (hosted on Cloudflare Workers and D1). The server stores the license key, the plan, the paid period, the Paddle customer and transaction identifiers, and the email address of the buyer, so the key can be emailed and sent again on request.</li>
+        <li><strong>Activation.</strong> When you activate a key, Branchlane sends the key, a one-way SHA-256 hash of your Mac's hardware identifier (the identifier itself never leaves the Mac), and the Mac's name, to enforce the limit of 3 Macs and to let you see and remove them. A yearly license checks in about once a day with the signed license token. No repository data, usage summary, or other content is sent.</li>
+        <li><strong>Email.</strong> The license key is emailed to the buyer through an email delivery provider. We send no marketing email.</li>
+        <li><strong>Updates.</strong> Branchlane uses Sparkle to check <code>bbdyno.github.io</code> for updates about once a day and downloads them from GitHub. These requests carry the app and macOS versions, like any web request; no system profile is sent. You can turn automatic updates off in Settings &gt; License.</li>
+        <li><strong>Retention.</strong> License records are kept while the license exists and for the period tax and accounting rules require. Removing a Mac in Settings &gt; License deletes its record. To have your records deleted, contact us through the support page.</li>
+      </ul>
 
       <h2>6. Optional AI</h2>
       <p>AI features are optional. Repository content, such as diffs and commit data, is sent only when you invoke an AI action, and only to the provider you configured: a local server, Anthropic, OpenAI or a compatible service, or Apple's on-device model.</p>
