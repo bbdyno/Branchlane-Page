@@ -1,10 +1,12 @@
 // Website sales of the Branchlane build from the website (DMG), through Paddle.
-// Fill these in from Paddle (Developer tools > Authentication for the client-side token,
-// Catalog for the price IDs). Until `paddleToken` is set, the buy page says sales have not opened.
+// From Paddle: the client-side token (Developer tools > Authentication; public by design) and the
+// price IDs of the product "Branchlane Pro" (Catalog). Until `open` is true the buy page says sales
+// have not opened: turn it on once the Paddle account is verified and this domain is approved.
 window.BRANCHLANE_STORE = {
-  paddleToken: '',
-  environment: 'sandbox', // 'production' when live
-  prices: { yearly: '', lifetime: '' },
+  open: false,
+  paddleToken: 'live_9951133802a2a761f7352bf6d86',
+  environment: 'production', // 'sandbox' with a sandbox token and sandbox price IDs
+  prices: { yearly: 'pri_01m92xsnvc2r0nfxk447t44yc5', lifetime: 'pri_01m92xw2e35jjcbqy9798b3bg7' },
   licenseServer: 'https://branchlane-license.enori.workers.dev',
   download: 'https://github.com/bbdyno/Branchlane-Page/releases/latest/download/Branchlane.dmg'
 };
@@ -16,7 +18,7 @@ window.BRANCHLANE_STORE = {
   const text = JSON.parse(document.getElementById('store-text').textContent);
   const $ = (selector) => page.querySelector(selector);
   const show = (name) => page.querySelectorAll('[data-state]').forEach((el) => { el.hidden = el.dataset.state !== name; });
-  const ready = Boolean(store.paddleToken && store.prices.yearly && store.prices.lifetime);
+  const ready = Boolean(store.open && store.paddleToken && store.prices.yearly && store.prices.lifetime);
 
   page.querySelectorAll('[data-download]').forEach((a) => { a.href = store.download; });
 
